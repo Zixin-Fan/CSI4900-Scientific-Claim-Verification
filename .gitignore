@@ -229,3 +229,9 @@ csi4900-env/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
+
+# SciFact dataset (download from https://github.com/allenai/scifact)
+data/scifact/
+
+# Mac system file
+.DS_Store
