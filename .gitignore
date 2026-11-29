@@ -235,3 +235,5 @@ data/scifact/
 
 # Mac system file
 .DS_Store
+
+results/embeddings/
